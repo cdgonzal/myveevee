@@ -47,12 +47,13 @@ describe("Simplified marketing funnel", () => {
     }));
     const learnMore = await screen.findAllByRole("link", { name: "See How It Works" });
     fireEvent.click(learnMore[0]);
-    expect(await screen.findByRole("heading", { level: 1, name: "More of the life you want." })).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { level: 1, name: "How it works" })).toBeInTheDocument();
     const steps = within(screen.getByRole("region", { name: "How VeeVee helps you" }));
     expect(steps.getAllByRole("heading", { level: 2 }).map((heading) => heading.textContent)).toEqual([
-      "VeeVee gets to know you", "VeeVee explores your possibilities", "VeeVee helps you move forward",
+      "Add your info", "Run a simulation", "Get your results",
     ]);
-    expect(screen.getByRole("region", { name: "“I want the freedom to move again.”" })).toBeInTheDocument();
+    const story = screen.getByRole("region", { name: "“I want to walk around the block again.”" });
+    expect(story).toHaveTextContent("Could a platelet-rich plasma (PRP) injection help me walk more comfortably?");
     const howItWorksStarts = screen.getAllByRole("link", { name: "Start Now" });
     expect(howItWorksStarts).toHaveLength(2);
     for (const link of howItWorksStarts) expect(link).toHaveAttribute("href", "https://veevee.io");

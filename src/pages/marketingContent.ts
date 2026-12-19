@@ -26,15 +26,9 @@ export const HEALTH_TWIN_BENEFITS = [
 ] as const;
 
 export const PATIENT_STEPS = [
-  { number: "1", title: "VeeVee gets to know you", detail: "Brings the information you share into context, connecting your story with what matters to you." },
-  { number: "2", title: "VeeVee explores your possibilities", detail: "Uses your digital twin to explore options and possible paths toward your goals." },
-  { number: "3", title: "VeeVee helps you move forward", detail: "Brings together a suggested roadmap, relevant recommendations, and next steps to consider." },
-] as const;
-
-export const PATIENT_STORY_STEPS = [
-  { number: "1", title: "VeeVee gets to know Liam", detail: "Brings the information he shares into context with his goal of moving more freely." },
-  { number: "2", title: "VeeVee explores his possibilities", detail: "Uses his digital twin to explore possible paths toward his mobility goal." },
-  { number: "3", title: "VeeVee helps him move forward", detail: "Brings together a suggested roadmap and relevant options to discuss with his wellness team." },
+  { number: "1", title: "Add your info", detail: "Tell VeeVee about yourself and what you’d like to do." },
+  { number: "2", title: "Run a simulation", detail: "Explore different ways you could reach your goal." },
+  { number: "3", title: "Get your results", detail: "See your options and suggested next steps." },
 ] as const;
 
 export const HEALTH_TWIN_FAQS = [

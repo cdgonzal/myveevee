@@ -192,22 +192,16 @@ const coreBodies = {
     <p><a href="/how-it-works">See How It Works</a></p>
   `,
   "/how-it-works": `
-    <h1>More of the life you want.</h1>
-    <p>Your goals. VeeVee helps you find a way forward.</p>
-    <h2>1. VeeVee gets to know you</h2><p>Brings the information you share into context, connecting your story with what matters to you.</p>
-    <h2>2. VeeVee explores your possibilities</h2><p>Uses your digital twin to explore options and possible paths toward your goals.</p>
-    <h2>3. VeeVee helps you move forward</h2><p>Brings together a suggested roadmap, relevant recommendations, and next steps to consider.</p>
+    <h1>How it works</h1>
+    <h2>1. Add your info</h2><p>Tell VeeVee about yourself and what you’d like to do.</p>
+    <h2>2. Run a simulation</h2><p>Explore different ways you could reach your goal.</p>
+    <h2>3. Get your results</h2><p>See your options and suggested next steps.</p>
     <p><a href="https://veevee.io">Start Now</a></p>
-    <p>Your twin. Your simulation.</p>
     <section aria-labelledby="patient-story-heading">
       <p>Illustrative example</p>
-      <h2 id="patient-story-heading">“I want the freedom to move again.”</h2>
+      <h2 id="patient-story-heading">“I want to walk around the block again.”</h2>
       <p>— Liam</p>
-      <ol>
-        <li><h3>VeeVee gets to know Liam</h3><p>Brings the information he shares into context with his goal of moving more freely.</p></li>
-        <li><h3>VeeVee explores his possibilities</h3><p>Uses his digital twin to explore possible paths toward his mobility goal.</p></li>
-        <li><h3>VeeVee helps him move forward</h3><p>Brings together a suggested roadmap and relevant options to discuss with his wellness team.</p></li>
-      </ol>
+      <p>Knee arthritis makes walking painful for Liam. His results give him a question to take to his pain specialist: “Could a platelet-rich plasma (PRP) injection help me walk more comfortably? What other options should I consider?”</p>
       <p><a href="https://veevee.io">Start Now</a></p>
     </section>
     <h2>A few things to know</h2>

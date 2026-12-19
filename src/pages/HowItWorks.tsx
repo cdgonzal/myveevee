@@ -1,7 +1,7 @@
 import { Accordion, AccordionButton, AccordionIcon, AccordionItem, AccordionPanel, Box, Heading, Link as CLink, SimpleGrid, Stack, Text, useColorModeValue } from "@chakra-ui/react";
 import { Link as RouterLink } from "react-router-dom";
 import { APP_LINKS } from "../config/links";
-import { HEALTH_TWIN_FAQS, PATIENT_STORY_STEPS, PATIENT_STEPS } from "./marketingContent";
+import { HEALTH_TWIN_FAQS, PATIENT_STEPS } from "./marketingContent";
 import { CampaignScene } from "../components/CampaignScene";
 import { StartButton } from "../components/StartButton";
 
@@ -10,11 +10,7 @@ export default function HowItWorks() {
   const isDark = useColorModeValue(false, true);
   return (
     <Stack spacing={{ base: 8, md: 10 }} maxW="5xl" mx="auto" py={{ base: 2, md: 6 }}>
-      <Stack spacing={4} maxW="3xl">
-        <Text fontSize="sm" letterSpacing="0.16em" textTransform="uppercase" color="accent.soft">How It Works</Text>
-        <Heading as="h1" size={{ base: "xl", md: "2xl" }}>More of the life you want.</Heading>
-        <Text fontSize="lg" color="text.muted">Your goals. VeeVee helps you find a way forward.</Text>
-      </Stack>
+      <Heading as="h1" size={{ base: "xl", md: "2xl" }}>How it works</Heading>
 
       <SimpleGrid as="section" aria-label="How VeeVee helps you" columns={{ base: 1, md: 3 }} spacing={5}>
         {PATIENT_STEPS.map((step, index) => (
@@ -35,24 +31,16 @@ export default function HowItWorks() {
 
       <Stack align="center" spacing={3}>
         <StartButton placement="how_it_works_steps_start" w={{ base: "full", sm: "auto" }}>Start Now</StartButton>
-        <Text fontSize="sm" color="text.muted">Your twin. Your simulation.</Text>
       </Stack>
 
       <Stack as="section" aria-labelledby="patient-story-heading" spacing={6} bg={panelBg}
         borderWidth="1px" borderColor="border.default" borderRadius="2xl" p={{ base: 6, md: 8 }}>
         <Stack spacing={3} maxW="3xl">
           <Text fontSize="xs" fontWeight="700" letterSpacing="0.16em" textTransform="uppercase" color="accent.soft">Illustrative example</Text>
-          <Heading id="patient-story-heading" as="h2" size="lg">“I want the freedom to move again.”</Heading>
+          <Heading id="patient-story-heading" as="h2" size="lg">“I want to walk around the block again.”</Heading>
           <Text color="text.muted">— Liam</Text>
         </Stack>
-        <SimpleGrid as="ol" listStyleType="none" m={0} p={0} columns={{ base: 1, md: 3 }} spacing={6}>
-          {PATIENT_STORY_STEPS.map((step) => (
-            <Stack as="li" key={step.number} spacing={3} borderTopWidth="2px" borderColor="accent.primary" pt={4}>
-              <Heading as="h3" size="sm"><Box as="span" color="accent.primary">{step.number}.</Box> {step.title}</Heading>
-              <Text color="text.muted">{step.detail}</Text>
-            </Stack>
-          ))}
-        </SimpleGrid>
+        <Text color="text.muted">Knee arthritis makes walking painful for Liam. His results give him a question to take to his pain specialist: “Could a platelet-rich plasma (PRP) injection help me walk more comfortably? What other options should I consider?”</Text>
         <StartButton placement="how_it_works_story_start" alignSelf={{ base: "stretch", sm: "flex-start" }}>Start Now</StartButton>
       </Stack>
 
